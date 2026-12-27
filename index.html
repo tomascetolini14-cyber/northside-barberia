@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NORTHSIDE — Barbería en Mar del Plata</title>
+  <meta
+    name="description"
+    content="NORTHSIDE es una barbería moderna y minimalista en Mar del Plata. Cortes clásicos, fade, perfilado de barba y ritual de toalla caliente. Reservá tu turno por WhatsApp."
+  />
+  <meta name="theme-color" content="#141311" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23141311'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-size='34' fill='%23EFE8DC'%3EN%3C/text%3E%3C/svg%3E" />
+
+  <!-- Tipografías modernas y editoriales -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Ir al contenido principal</a>
+
+  <!-- Header fijo minimalista -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="NORTHSIDE Inicio">
+        <span class="brand-wordmark">NORTHSIDE</span>
+        <span class="brand-tag">Mar del Plata</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#galeria" class="nav-link">Galería</a>
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <a href="#ubicacion" class="nav-link">Ubicación</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="#reservar"
+          class="btn btn-sm btn-header"
+          data-whatsapp-link
+          data-whatsapp-message="Hola NORTHSIDE, quisiera reservar un turno."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Reservar
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menú móvil -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu-nav" aria-label="Navegación móvil">
+      <a href="#inicio" class="mobile-link">Inicio</a>
+      <a href="#servicios" class="mobile-link">Servicios y precios</a>
+      <a href="#galeria" class="mobile-link">Galería</a>
+      <a href="#nosotros" class="mobile-link">Sobre nosotros</a>
+      <a href="#ubicacion" class="mobile-link">Ubicación y horarios</a>
+      <a
+        href="#reservar"
+        class="btn btn-primary btn-full mobile-cta"
+        data-whatsapp-link
+        data-whatsapp-message="Hola NORTHSIDE, quisiera reservar un turno."
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.49 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.42"/>
+        </svg>
+        Reservar por WhatsApp
+      </a>
+    </nav>
+    <div class="mobile-menu-meta">
+      <p id="mobileAddress">Zona Güemes · Mar del Plata</p>
+      <p id="mobileHours">Mar a Sáb · 10:00 a 20:30</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- 1. Inicio / Hero -->
+    <section class="hero" id="inicio">
+      <div class="hero-media">
+        <img
+          src="assets/images/hero.jpg"
+          alt="Interior minimalista y elegante de NORTHSIDE Barbería en Mar del Plata"
+          class="hero-img"
+          fetchpriority="high"
+          decoding="async"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow hero-animate">Barbería de autor · Mar del Plata</p>
+        <h1 class="hero-title hero-animate">
+          Precisión clásica,<br />
+          <em>presencia</em> contemporánea.
+        </h1>
+        <p class="hero-subtitle hero-animate">
+          Un espacio sereno y minimalista donde cada corte y cada barba se trabajan con
+          tiempo, técnica y atención al detalle.
+        </p>
+
+        <div class="hero-actions hero-animate">
+          <a
+            href="#reservar"
+            class="btn btn-light"
+            data-whatsapp-link
+            data-whatsapp-message="Hola NORTHSIDE, quiero reservar un turno."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.49 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.42"/>
+            </svg>
+            Reservar por WhatsApp
+          </a>
+          <a href="#servicios" class="btn btn-outline-light">Ver servicios</a>
+        </div>
+      </div>
+
+      <div class="container hero-footer">
+        <div class="hero-meta-grid">
+          <div class="hero-meta-item">
+            <span class="meta-label">Ubicación</span>
+            <span class="meta-value" id="heroAddress">Güemes · Mar del Plata</span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="meta-label">Horarios</span>
+            <span class="meta-value" id="heroHours">Mar a Sáb · 10:00 – 20:30</span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="meta-label">Turnos</span>
+            <span class="meta-value">Exclusivamente por WhatsApp</span>
+          </div>
+        </div>
+        <a href="#servicios" class="scroll-cue" aria-label="Bajar a servicios">
+          <span>Deslizar</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 4v15m0 0-5-5m5 5 5-5" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. Servicios y Precios -->
+    <section class="section section-light" id="servicios">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow eyebrow-dark">01 — Servicios</p>
+            <h2 class="section-title">Servicios &amp; <em>precios</em></h2>
+          </div>
+          <p class="section-lead">
+            Elegí tu servicio y coordiná tu turno directamente por WhatsApp. Cada sesión incluye
+            asesoramiento y acabado acorde a tu estilo.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filtrar servicios">
+          <button type="button" class="filter-btn is-active" data-filter="todos" role="tab" aria-selected="true">
+            Todos
+          </button>
+          <button type="button" class="filter-btn" data-filter="cabello" role="tab" aria-selected="false">
+            Cabello
+          </button>
+          <button type="button" class="filter-btn" data-filter="barba" role="tab" aria-selected="false">
+            Barba
+          </button>
+          <button type="button" class="filter-btn" data-filter="combos" role="tab" aria-selected="false">
+            Combos
+          </button>
+        </div>
+
+        <!-- Renderizado dinámicamente desde js/config.js -->
+        <div class="services-list reveal" id="servicesList" aria-live="polite"></div>
+
+        <p class="price-note reveal">
+          * Valores de referencia expresados en pesos argentinos (ARS). Editables fácilmente desde
+          <code>js/config.js</code>. Los turnos se confirman únicamente por WhatsApp.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. Galería de Fotografías -->
+    <section class="section section-beige" id="galeria">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow eyebrow-dark">02 — Galería</p>
+            <h2 class="section-title">Nuestro <em>espacio</em> y trabajo</h2>
+          </div>
+          <p class="section-lead">
+            Luz cálida, líneas limpias y oficio real. Tocá cualquier fotografía para verla en
+            detalle.
+          </p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-item gallery-feature reveal">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-index="0"
+              aria-label="Ampliar foto: Perfilado y diseño de barba"
+            >
+              <img
+                src="assets/images/gallery-beard.jpg"
+                alt="Perfilado de barba con tijera y peine en NORTHSIDE"
+                loading="lazy"
+                decoding="async"
+                class="img-portrait"
+              />
+              <span class="gallery-caption">
+                <span>Perfilado de barba</span>
+                <small>Ver foto</small>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item gallery-feature reveal">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-index="1"
+              aria-label="Ampliar foto: Acabado taper fade moderno"
+            >
+              <img
+                src="assets/images/gallery-fade.jpg"
+                alt="Acabado de corte taper fade y barba prolija"
+                loading="lazy"
+                decoding="async"
+                class="img-portrait"
+              />
+              <span class="gallery-caption">
+                <span>Taper fade</span>
+                <small>Ver foto</small>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item gallery-wide reveal">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-index="2"
+              aria-label="Ampliar foto: Ritual de toalla caliente"
+            >
+              <img
+                src="assets/images/gallery-towel.jpg"
+                alt="Ritual tradicional de toalla caliente en sillón negro"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="gallery-caption">
+                <span>Toalla caliente</span>
+                <small>Ver foto</small>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item gallery-wide reveal">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-index="3"
+              aria-label="Ampliar foto: Sala de espera minimalista"
+            >
+              <img
+                src="assets/images/gallery-lounge.jpg"
+                alt="Sala de espera cálida con sillón negro y paredes beige"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="gallery-caption">
+                <span>Sala de espera</span>
+                <small>Ver foto</small>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item gallery-wide reveal">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-index="4"
+              aria-label="Ampliar foto: Estaciones de barbería"
+            >
+              <img
+                src="assets/images/gallery-station.jpg"
+                alt="Sillones negros y estaciones minimalistas de travertino"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="gallery-caption">
+                <span>El estudio</span>
+                <small>Ver foto</small>
+              </span>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Información del negocio / Nosotros -->
+    <section class="section section-light" id="nosotros">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media reveal">
+            <div class="about-frame">
+              <img
+                src="assets/images/about-detail.jpg"
+                alt="Herramientas de barbería minimalistas: tijeras negras, navaja, peine y toalla blanca"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+
+          <div class="about-copy reveal">
+            <p class="eyebrow eyebrow-dark">03 — Sobre nosotros</p>
+            <h2 class="section-title">
+              Más que un corte,<br />
+              un momento de <em>calma</em>.
+            </h2>
+            <p class="body-text">
+              En <strong>NORTHSIDE</strong> entendemos la barbería como un oficio cuidado y sin
+              apuro. Nacimos en Mar del Plata con una propuesta simple: combinar la técnica
+              clásica de tijera y navaja con un ambiente moderno, sereno y acogedor.
+            </p>
+            <p class="body-text">
+              Cada turno está pensado para que te desconectes de la rutina, recibas un
+              asesoramiento honesto según tu tipo de cabello y salgas con un resultado prolijo
+              que se mantenga bien con el paso de los días.
+            </p>
+
+            <div class="pillars-grid">
+              <div class="pillar">
+                <span class="pillar-num">01</span>
+                <h3>Atención sin apuro</h3>
+                <p>Trabajamos con turnos coordinados por WhatsApp para dedicarle el tiempo justo a cada visita.</p>
+              </div>
+              <div class="pillar">
+                <span class="pillar-num">02</span>
+                <h3>Técnica y detalle</h3>
+                <p>Cortes clásicos, fade y perfilado de barba con herramientas de precisión y terminación natural.</p>
+              </div>
+              <div class="pillar">
+                <span class="pillar-num">03</span>
+                <h3>Ambiente minimalista</h3>
+                <p>Un estudio pensado en tonos cálidos, orden impecable y productos seleccionados para tu cuidado.</p>
+              </div>
+              <div class="pillar">
+                <span class="pillar-num">04</span>
+                <h3>Trato directo</h3>
+                <p>Sin formularios ni esperas: escribís, coordinás tu horario y listo.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Ubicación y Horarios -->
+    <section class="section section-beige" id="ubicacion">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow eyebrow-dark">04 — Ubicación y horarios</p>
+            <h2 class="section-title">Encontranos en <em>Mar del Plata</em></h2>
+          </div>
+          <p class="section-lead">
+            Te esperamos en nuestro estudio con fácil acceso y un entorno tranquilo para tu
+            próximo corte.
+          </p>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-card reveal">
+            <div class="info-block">
+              <span class="meta-label-dark">Dirección</span>
+              <p class="info-value" id="addressText">
+                Calle de ejemplo 1234, Zona Güemes<br />Mar del Plata, Buenos Aires
+              </p>
+              <div class="info-actions">
+                <a
+                  href="#"
+                  id="mapsLink"
+                  class="btn btn-sm btn-dark"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Cómo llegar
+                </a>
+                <button type="button" class="btn btn-sm btn-outline-dark" id="copyAddressBtn">
+                  Copiar dirección
+                </button>
+              </div>
+              <span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></span>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="info-block">
+              <span class="meta-label-dark">Horarios de atención</span>
+              <ul class="hours-list" id="hoursList"></ul>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="info-block">
+              <span class="meta-label-dark">Contacto directo</span>
+              <div class="contact-links">
+                <a href="#" id="phoneLink" class="text-link"></a>
+                <a href="#" id="instagramLink" class="text-link" target="_blank" rel="noopener noreferrer"></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-frame reveal">
+            <iframe
+              id="mapIframe"
+              title="Mapa de ubicación de NORTHSIDE Barbería en Mar del Plata"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-57.5620%2C-38.0210%2C-57.5300%2C-38.0010&amp;layer=mapnik"
+            ></iframe>
+            <div class="map-badge">
+              <span>NORTHSIDE</span>
+              <small>Mar del Plata, Argentina</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Sección final de Reservas por WhatsApp -->
+    <section class="section section-dark" id="reservar">
+      <div class="container">
+        <div class="cta-grid">
+          <div class="cta-copy reveal">
+            <p class="eyebrow">05 — Reservas</p>
+            <h2 class="section-title title-light">
+              Reservá tu próximo turno<br />
+              en <em>segundos</em>.
+            </h2>
+            <p class="cta-lead">
+              Elegí el servicio y la franja que te quede más cómoda. Te redirigimos directo a
+              nuestro WhatsApp con el mensaje listo para confirmar disponibilidad.
+            </p>
+          </div>
+
+          <div class="cta-panel reveal">
+            <div class="field-group">
+              <label for="bookingService" class="field-label">Servicio</label>
+              <select id="bookingService" class="field-control"></select>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">Preferencia de horario</span>
+              <div class="slot-options" role="radiogroup" aria-label="Preferencia de horario">
+                <button type="button" class="slot-btn is-selected" data-slot="Mañana (10:00 – 13:00)" role="radio" aria-checked="true">
+                  Mañana
+                </button>
+                <button type="button" class="slot-btn" data-slot="Tarde (13:00 – 17:00)" role="radio" aria-checked="false">
+                  Tarde
+                </button>
+                <button type="button" class="slot-btn" data-slot="Última hora (17:00 – 20:30)" role="radio" aria-checked="false">
+                  Última hora
+                </button>
+              </div>
+            </div>
+
+            <a
+              href="#"
+              id="bookingWhatsappBtn"
+              class="btn btn-light btn-full"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.49 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.42"/>
+              </svg>
+              Enviar mensaje por WhatsApp
+            </a>
+            <p class="cta-disclaimer">
+              Este botón abre tu aplicación de WhatsApp con un mensaje prearmado. El turno queda
+              confirmado recién cuando te respondemos por chat.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-wordmark">NORTHSIDE</span>
+          <p>Barbería contemporánea en Mar del Plata. Cortes clásicos, fade y barba con turno por WhatsApp.</p>
+        </div>
+
+        <div class="footer-col">
+          <span class="meta-label">Navegación</span>
+          <a href="#inicio">Inicio</a>
+          <a href="#servicios">Servicios y precios</a>
+          <a href="#galeria">Galería</a>
+          <a href="#nosotros">Sobre nosotros</a>
+          <a href="#ubicacion">Ubicación</a>
+        </div>
+
+        <div class="footer-col">
+          <span class="meta-label">Estudio</span>
+          <p id="footerAddress">Zona Güemes, Mar del Plata</p>
+          <p id="footerHours">Mar a Sáb · 10:00 – 20:30</p>
+          <a
+            href="#"
+            data-whatsapp-link
+            data-whatsapp-message="Hola NORTHSIDE, quiero hacer una consulta."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            WhatsApp directo
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="currentYear"></span> NORTHSIDE Barbería · Mar del Plata, Argentina.</p>
+        <a href="#inicio" class="back-to-top" aria-label="Volver al inicio">Volver arriba ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a
+    href="#"
+    class="wa-float"
+    aria-label="Reservar turno por WhatsApp"
+    data-whatsapp-link
+    data-whatsapp-message="Hola NORTHSIDE, quiero reservar un turno."
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.49 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.42"/>
+    </svg>
+    <span class="wa-float-label">Reservar</span>
+  </a>
+
+  <!-- Lightbox de galería -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Vista ampliada de fotografía">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Cerrar galería">
+      ✕
+    </button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Foto anterior">
+      ‹
+    </button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" id="lightboxImg" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Siguiente foto">
+      ›
+    </button>
+  </div>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
